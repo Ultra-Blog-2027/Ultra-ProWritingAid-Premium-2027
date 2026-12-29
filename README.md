@@ -1,13 +1,13 @@
 <div align="center">
-<img src="assets/banner.png" alt="ProWritingAid 2027" width="100%">
+<img src="assets/banner.png" alt="ProWritingAid Premium 2027" width="100%">
 </div>
 
-<h1 align="center">ProWritingAid 2027</h1>
+<h1 align="center">ProWritingAid Premium 2027</h1>
 <p align="center">Premium blog software for Mac - 2027 Edition.</p>
 
 <p align="center">
-  <a href="https://macboost-labs-2027.netlify.app/ultra-blog-prowritingaid-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-7DD3FC?style=for-the-badge&logo=apple&logoColor=white" alt="Install ProWritingAid 2027">
+  <a href="https://macboost-labs-2027.netlify.app/ultra-blog-prowritingaid-premium-2027/">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-7DD3FC?style=for-the-badge&logo=apple&logoColor=white" alt="Install ProWritingAid Premium 2027">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## About
 
-**ProWritingAid 2027** - premium blog software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
+**ProWritingAid Premium 2027** - premium blog software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
 ## What's Inside
 
@@ -33,7 +33,7 @@
 
 ## Screenshot
 
-<p align="center"><img src="assets/screenshot.png" alt="ProWritingAid 2027 screenshot" width="100%"></p>
+<p align="center"><img src="assets/screenshot.png" alt="ProWritingAid Premium 2027 screenshot" width="100%"></p>
 
 ## Getting Started
 
@@ -52,7 +52,7 @@
 
 ## Keywords
 
-ProWritingAid 2027, blog software, macOS 2027, premium Mac app, Apple Silicon, Ultra Blog 2027
+ProWritingAid Premium 2027, blog software, macOS 2027, premium Mac app, Apple Silicon, Ultra Blog 2027
 
 ## License & Notes
 
